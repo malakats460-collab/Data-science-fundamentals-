@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{margin:0}[hidden]{display:none!important}</style>
+<title>اختبري نفسك في علم البيانات</title>
+<meta name="claude:search" content="Arabic self-test platform for a Data Sciences Fundamentals final exam. Students answer 50 multiple choice questions with instant correction and practise essay questions against model answers. Quiz and flashcard style revision.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* layout: single narrow column, tabs on top, one question per card */
+:root{--bg:#f3f6f8;--card:#fff;--fg:#17242e;--mute:#5b6b78;--line:#d5dee5;--accent:#0f6e7c;--on:#fff;--good:#1d7a45;--goodbg:#e3f4e9;--bad:#b0362f;--badbg:#fbe7e5;--f:'IBM Plex Sans Arabic',system-ui,sans-serif;--m:'IBM Plex Mono',ui-monospace,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10181e;--card:#19242c;--fg:#e6eef3;--mute:#9cadb9;--line:#2e3d48;--accent:#57c2cf;--on:#08252a;--good:#6fd39b;--goodbg:#15352a;--bad:#ff9d94;--badbg:#3d2224;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#10181e;--card:#19242c;--fg:#e6eef3;--mute:#9cadb9;--line:#2e3d48;--accent:#57c2cf;--on:#08252a;--good:#6fd39b;--goodbg:#15352a;--bad:#ff9d94;--badbg:#3d2224;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.7 var(--f);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+main{max-width:680px;margin:auto;padding-block:20px 40px;display:flex;flex-direction:column;gap:14px}
+h1{font-size:1.45rem;margin:0}h2{font-size:1.1rem;margin:0}
+.mute{color:var(--mute);font-size:.9rem;margin:0}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+button{font:inherit;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 14px;cursor:pointer}
+button.p,button[aria-pressed="true"]{background:var(--accent);color:var(--on);border-color:var(--accent)}
+button:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+button:disabled{cursor:default}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.en{direction:ltr;text-align:left}
+.opt{direction:ltr;text-align:left;width:100%}
+.opt.ok{background:var(--goodbg);border-color:var(--good);color:var(--good);font-weight:600}
+.opt.no{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden}.bar i{display:block;height:100%;background:var(--accent)}
+textarea{font:inherit;direction:ltr;width:100%;box-sizing:border-box;min-height:130px;background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.ans{border-top:1px solid var(--line);padding-top:10px}.ans ul{margin:4px 0;padding-left:20px}.ans p{margin:6px 0}
+pre{font:13px/1.6 var(--m);overflow-x:auto;background:var(--bg);padding:10px;border-radius:8px;margin:6px 0}
+.big{font:600 2.4rem var(--m);text-align:center;direction:ltr}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600&family=IBM+Plex+Mono:wght@400;600&display=swap">
+</head>
+<body>
+<main dir="rtl" lang="ar">
+<h1>اختبري نفسك: Data Science</h1>
+<div class="row" id="tabs"></div>
+<div id="app" style="display:flex;flex-direction:column;gap:12px"></div>
+</main>
+<script>
+// [question, A, B, C, D, correct]
+const M=`Data Science is best described as a combination of multiple disciplines that uses:|Only graphic design and web development|Statistics, data analysis and machine learning to extract knowledge from data|Only hardware engineering and networking|Only accounting and bookkeeping methods|B
+Which of the following is the core focus of Data Science?|Designing computer hardware|Writing operating systems|Building physical networks|Data gathering, analysis and decision-making|D
+Which business question is answered by predictive analysis?|What will happen next?|Should we choose A or B?|Where is the data physically stored?|Who created the data file?|A
+Finding hidden information or patterns in data is called:|Data encryption|Data archiving|Pattern discovery|Hardware testing|C
+Which is an example of a Data Science application mentioned in the tutorials?|Assembling a motherboard|Installing an operating system|Forecasting next year's revenue of a company|Printing a financial report on paper|C
+The last step of a typical Data Science process is to:|Represent the result with useful insights the company can understand|Delete the original data|Buy new servers|Re-install the software|A
+In data preparation, 'cleaning the data' means:|Adding random values to the data|Printing the data on paper|Encrypting the data|Removing erroneous values from the data|D
+A suitable way to handle missing values in a numeric column is to:|Always leave them empty|Replace them with a suitable value such as the column mean|Delete the whole data set|Replace them with random text|B
+Which Pandas function removes rows that contain missing values?|fillna_all()|remove_text()|clean_rows()|dropna()|D
+Converting a column to a numeric type such as float in Pandas is done with:|tostring()|astype()|convert_rows()|cast_table()|B
+The data science lifecycle is best defined as:|A systematic approach showing the steps to develop, deploy and maintain a data science project|A list of programming languages|A hardware maintenance schedule|A method for designing web pages|A
+The data science lifecycle starts with understanding:|The final report format|The programming language to use|The business problem (the 'why')|The server brand to buy|C
+In the lifecycle, which activity should be done BEFORE building a model?|Collecting and preparing the data|Presenting final results|Maintaining the deployed model|Retiring the project|A
+A trained model is usually evaluated using:|Only the training data|Randomly generated words|Test data that was not used for training|The project title|C
+Data can be categorized into which two main groups?|Fast and slow data|Structured and unstructured data|Public and private hardware|Printed and handwritten data|B
+Which is an example of structured data?|A folder of photographs|A recorded voice message|A free-text email body|A table in a relational database|D
+Which is an example of unstructured data?|A spreadsheet with fixed columns|Images and free text documents|A database table with defined fields|A table of numbers in rows and columns|B
+One purpose of Data Science is to structure data so that it becomes:|Larger in file size|Impossible to edit|Hidden from users|Interpretable and easy to work with|D
+In a database table, a row typically represents:|One record (observation)|The name of the database|The table's data type|The programming language|A
+SQL is a standard language used for:|Designing web page layouts|Drawing 3D animations|Storing, manipulating and retrieving data in databases|Compiling operating systems|C
+Which programming language is widely used by Data Scientists?|COBOL|Assembly only|Python|HTML|C
+NumPy is a Python library used for:|Working with arrays|Building websites|Sending emails|Editing images only|A
+Pandas is a Python library mainly used to:|Create operating systems|Play audio files|Design hardware chips|Analyze and manipulate data|D
+A Pandas DataFrame is:|A one-dimensional list of text only|A two-dimensional table-like data structure with rows and columns|A type of database server|A chart drawn on screen|B
+Which Pandas function reads a CSV file into a DataFrame?|open_table()|load_text()|import_rows()|read_csv()|D
+Which DataFrame method shows the first rows of the data?|top_end()|head()|first_all()|begin()|B
+Which DataFrame method summarizes statistics such as count, mean and standard deviation?|describe()|summary_text()|explain()|statistics_off()|A
+Which Python library is commonly used to plot graphs and charts?|Django|Flask|Matplotlib|Tkinter-DB|C
+The mean of the values 10, 20, 30 and 40 is:|25|20|30|100|A
+The median is:|The most frequent value|The largest value|The middle value of the sorted data|The sum of all values|C
+The mode of a data set is:|The average of all values|The value that appears most often|The middle value|The difference between max and min|B
+The 25th percentile of a data set is the value below which:|25 observations are removed|Exactly 25 values exist|75% of values are negative|25% of the observations fall|D
+Which NumPy function calculates a percentile?|np.rank_all()|np.percentile()|np.slice_pct()|np.divide100()|B
+Standard deviation measures:|The number of rows in the data|The largest value in the data|The data file size|How spread out the values are around the mean|D
+A LOW standard deviation indicates that the values are:|Close to the mean|Far from the mean|All negative|All identical in type only|A
+Variance is related to standard deviation as follows:|Variance is the square root of the standard deviation|They are always equal|Standard deviation is the square root of the variance|Variance is the mean divided by two|C
+The general form of a linear function is:|f(x) = x² + y²|f(x) = a / b|f(x) = ax + b|f(x) = log(x) only|C
+In the linear function f(x) = ax + b, the value 'a' represents the:|Slope of the line|Intercept of the line|Mean of the data|Number of observations|A
+In f(x) = ax + b, the value 'b' (intercept) is the value of f(x) when:|x equals 1|x is at its maximum|The slope is infinite|x equals 0|D
+A positive slope means that as x increases, f(x):|Decreases|Increases|Stays constant|Becomes undefined|B
+A correlation coefficient always lies between:|0 and 100|-100 and 100|0 and infinity|-1 and 1|D
+A correlation coefficient of 0.9 indicates:|A strong negative relationship|A strong positive relationship|No relationship|A perfect negative relationship|B
+A correlation coefficient of -1 means:|A perfect negative linear relationship|A perfect positive linear relationship|No linear relationship|A weak relationship|A
+A correlation matrix is:|A list of missing values|A chart of file sizes|A table showing correlation coefficients between pairs of variables|A matrix of text labels|C
+Which statement about correlation and causality is correct?|Correlation does not necessarily imply causation|Correlation always proves causation|Causation is impossible to study|Correlation means one variable is always the cause|A
+Linear regression is used to:|Delete duplicate rows|Convert text to images|Model the relationship between variables with a straight line|Encrypt a database|C
+In a regression table, a coefficient shows:|The number of missing values|The change in the dependent variable for a one-unit change in the independent variable|The size of the data set|The name of the library used|B
+A p-value lower than 0.05 usually means the result is:|Statistically insignificant|Missing|Always caused by an error|Statistically significant|D
+R-squared in a regression table indicates:|The number of rows in the data|How much of the variation in the dependent variable the model explains|The slope of the line only|The p-value of the intercept|B
+Machine learning is a branch of data science in which systems:|Are programmed without any data|Only store data in tables|Only display charts|Learn patterns from data to make predictions|D`.split('\n').map(l=>l.split('|'));
+
+// essay: [question, answer] ; "- " = bullet, ``` = code
+const E=[
+["What is Data Science?","An interdisciplinary field that combines mathematics, statistics, computer science, AI, machine learning and domain expertise to turn raw, complex data into useful insights and decisions."],
+["List the important skills for a data science specialist or engineer.","- Programming: Python, R, SQL\n- Statistics and Mathematics (incl. linear algebra)\n- Machine Learning algorithms and frameworks\n- Data Visualization: Tableau, Power BI, Matplotlib\n- Data Wrangling: cleaning, transforming, preparing\n- Big Data Tools: Hadoop, Spark, cloud\n- Non-technical: critical thinking, communication"],
+["List the core stages of the data science life cycle.","- Business Understanding: goal and success metrics\n- Data Collection: databases, APIs, scraping, files, sensors\n- Cleaning & Preparation: errors, duplicates, missing values, formatting\n- Exploratory Data Analysis: stats and charts\n- Modeling: train statistical or ML models\n- Evaluation: test on new data, fine-tune\n- Visualization: charts and dashboards\n- Deployment & Monitoring\n- Decision-Making"],
+["How does a data scientist work?","- Ask the right questions\n- Explore and collect data\n- Extract: transform to a standard format\n- Clean: remove erroneous values\n- Find and replace missing values (e.g. average)\n- Normalize: scale values to a practical range\n- Analyze, find patterns, predict\n- Represent the results with useful insights"],
+["What are the categories of data? Give usage examples.","By nature:\n- Quantitative: Discrete (number of orders) and Continuous (temperature, height)\n- Qualitative: Nominal (blood type, country) and Ordinal (low/medium/high)\nBy structure:\n- Structured: SQL tables, spreadsheets\n- Semi-structured: JSON, XML\n- Unstructured: emails, photos, videos, audio\nBy security sensitivity:\n- Public (press releases), Internal (memos), Confidential (medical, financial data)"],
+["What are the key benefits of data science?","- Better decision-making\n- Operational efficiency (less waste, predictive maintenance)\n- Innovation and automation\n- Personalized experiences\n- Risk and fraud management"],
+["What are the primary challenges of data science?","- Data availability and quality\n- Data integration and silos (ETL)\n- Scalability and Big Data\n- Security and privacy (GDPR, CCPA)\n- Model interpretability (black box)\n- Rapid technological evolution\n- Talent shortage and domain gap"],
+["What are the two common types of statistics and their uses?","- Descriptive: measures central tendency, variability and distribution\n- Inferential: estimation, hypothesis testing, correlation and regression analysis"],
+["What is Analysis of Variance (ANOVA)?","A statistical technique that determines whether the means of two or more independent groups differ significantly. It compares the spread within groups to the spread between groups, to see if differences are real or due to chance."],
+["List applications of ANOVA.","- Medicine: drug dosages, treatments, patient groups\n- Education: teaching methods\n- Market research: product preferences\n- Biology, psychology, economics: comparing interventions or strategies"],
+["Explain correlation, and the purpose of a function.","- Correlation measures the relationship between two variables.\n- A function predicts a value by converting input x to output f(x), using the relationship between two variables."],
+["List the measures of central tendency.","- Mean: sum of observations ÷ their count\n- Median: middle value of sorted data (average of the two middle values if even); better for skewed data\n- Mode: most frequent value; useful for categorical data"],
+["List and explain the measures of shape.","- Skewness: asymmetry of a distribution about its mean (right, left, zero)\n- Kurtosis: how heavy the tails are compared with normal (leptokurtic, mesokurtic, platykurtic)"],
+["List and explain the measures of relationship.","- Covariance: the degree to which two variables change together\n- Correlation: strength and direction of the linear relationship, from -1 to 1 (Pearson's coefficient)\n```r = Σ(x−x̄)(y−ȳ) / √[ Σ(x−x̄)² · Σ(y−ȳ)² ]```"],
+["Write Python code to read data.csv and find the variance.","```import pandas as pd\n\nhealth_data = pd.read_csv(\"data.csv\", header=0, sep=\",\")\nvar = health_data.var(ddof=0)\nprint(var)```\nملحوظة: بنك الأسئلة يستخدم np.var(health_data) بعد import numpy as np. نتيجتها تختلف حسب إصدار المكتبات (قد تعطي رقماً واحداً)، والسطر أعلاه يعطي تباين كل عمود. اسألي الدكتور أي صيغة يعتمدها."],
+["Write Python code to find the standard deviation of data.csv.","```import pandas as pd\n\nfull_health_data = pd.read_csv(\"data.csv\", header=0, sep=\",\")\nstd = full_health_data.std(ddof=0)\nprint(std)```\nملحوظة: في بنك الأسئلة: std = np.std(full_health_data). السطر أعلاه يضمن نتيجة لكل عمود."],
+["What are the categories of basic charts? Give usage examples.","- Comparison & ranking: bar, column (sales by category)\n- Trends over time: line, area (daily traffic)\n- Part-to-whole: pie, donut, stacked bar (budget split)\n- Relationships: scatter, bubble (ad spend vs sales)\n- Distribution: histogram, box plot (exam scores, salaries)"],
+["Classify the basic Python libraries in data science with examples.","- Manipulation & numerical: NumPy, Pandas, SciPy\n- Visualization: Matplotlib, Seaborn, Plotly\n- Machine & deep learning: Scikit-learn, PyTorch, TensorFlow"],
+["Classify the Excel functions every data scientist must know.","- Lookup: XLOOKUP, INDEX & MATCH\n- Conditional: SUMIFS, COUNTIFS, AVERAGEIFS, MINIFS, MAXIFS, SUMPRODUCT\n- Dynamic arrays & sampling: FILTER, UNIQUE, SORT, SEQUENCE, RANDARRAY, TAKE\n- Statistics: STDEV.S/P, VAR.S/P, PERCENTILE, CORREL, COUNT, COUNTA, COUNTBLANK\n- Cleaning & text: TRIM, PROPER, SUBSTITUTE, LEFT, RIGHT, MID, LEN, TEXTSPLIT, TEXTJOIN\n- Logic & errors: IF, IFS, SWITCH, IFERROR, LET, LAMBDA"],
+["Explain every line:\nimport pandas as pd\nd = {'col1': [1,2,3,4,7], 'col2': [4,5,6,9,5], 'col3': [7,8,12,1,11]}\ndf = pd.DataFrame(data=d)\nprint(df)","- Import the Pandas library as pd\n- Define the columns and rows in a variable d\n- Create a DataFrame with pd.DataFrame()\n- Print it: 3 columns and 5 rows"],
+["Complete: the use of max(), min() and mean().","- max(): finds the highest value in an array\n- min(): finds the lowest value in an array\n- NumPy mean(): finds the average value of an array"],
+["What does this code do?\nhealth_data.dropna(axis=0, inplace=True)","Removes rows with blank (missing) values."],
+["What does this code do?\nhealth_data = pd.read_csv(\"data.csv\", header=0, sep=\",\")","Extracts and reads the data with Pandas."],
+["What does this code do?\nprint(health_data.info())","Lists the data types within the data set."],
+["What does this code do?\nstd = np.std(full_health_data)","Finds the standard deviation."],
+["What does this code do?\nhealth_data.plot(x='Average_Pulse', y='Calorie_Burnage', kind='scatter')","Draws a scatter plot showing the linear relationship between Average_Pulse and Calorie_Burnage."],
+["Classify data collection methods and techniques.","Primary (from original sources):\n- Surveys and questionnaires, interviews, focus groups (8–12 people)\n- Observation, experiments and user testing\n- Automated tracking and sensors\nSecondary (already published):\n- Document and record analysis\n- Public and academic research\n- Web scraping and APIs"],
+["List data science careers.","- Data Analyst, Data Scientist, Data Engineer\n- Machine Learning / AI Engineer\n- BI Analyst / Engineer, Data Architect\n- Statistician / Quantitative Analyst\n- Data Product Manager / Strategist"],
+["What are the 5 Vs of Big Data? Explain.","- Volume: massive scale of data\n- Velocity: speed of creation and processing\n- Variety: different formats and sources\n- Veracity: accuracy and trustworthiness\n- Value: useful business insights"]
+];
+
+const KEY='ds-exam-v1';
+let S={wrong:[],known:[],drafts:{}};
+try{Object.assign(S,JSON.parse(localStorage.getItem(KEY))||{})}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const $=(t,p={},...k)=>{const e=Object.assign(document.createElement(t),p);e.append(...k);return e};
+const btn=(t,f,c='')=>$('button',{type:'button',textContent:t,onclick:f,className:c});
+const app=document.getElementById('app'),tabs=document.getElementById('tabs');
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const show=(...n)=>app.replaceChildren(...n);
+let tab='mcq';
+function nav(){tabs.replaceChildren(...[['mcq','اختياري MCQ',menu],['essay','مقالي',()=>essay(0)]].map(([id,t,f])=>{const b=btn(t,()=>{tab=id;nav();f()});b.setAttribute('aria-pressed',tab===id);return b}))}
+function menu(){
+  const all=M.map((_,i)=>i);
+  const c=$('div',{className:'card'},$('h2',{textContent:'اختاري نوع الاختبار'}),
+    btn('اختبار سريع: ١٠ أسئلة',()=>quiz(shuffle(all).slice(0,10)),'p'),
+    btn('محاكاة امتحان: ٢٠ سؤال',()=>quiz(shuffle(all).slice(0,20))),
+    btn('كل الأسئلة ('+M.length+')',()=>quiz(shuffle(all))));
+  const w=btn('مراجعة أخطائي ('+S.wrong.length+')',()=>quiz(shuffle(S.wrong)));w.disabled=!S.wrong.length;
+  c.append(w);show(c)}
+function quiz(ids,n=0,score=0){
+  if(n>=ids.length){
+    const p=Math.round(score/ids.length*100);
+    return show($('div',{className:'card'},$('h2',{textContent:'نتيجتك'}),$('div',{className:'big',textContent:score+' / '+ids.length}),$('p',{className:'mute',textContent:p+'% — '+(p>=85?'ممتاز':p>=65?'كويس، راجعي أخطاءك':'محتاجة مراجعة، وأعيدي المحاولة')}),btn('رجوع',menu,'p')))}
+  const i=ids[n],q=M[i],ans='ABCD'.indexOf(q[5]);
+  const card=$('div',{className:'card'}),next=btn(n+1<ids.length?'التالي':'النتيجة',()=>quiz(ids,n+1,score),'p');next.hidden=true;
+  const note=$('p',{className:'mute'});note.setAttribute('aria-live','polite');
+  const opts=shuffle([0,1,2,3]).map(k=>{const b=btn(q[k+1],()=>{
+    const ok=k===ans;if(ok)score++;
+    S.wrong=S.wrong.filter(x=>x!==i);if(!ok)S.wrong.push(i);save();
+    opts.forEach(o=>{o[1].disabled=true;if(o[0]===ans)o[1].classList.add('ok')});
+    if(!ok)b.classList.add('no');
+    note.textContent=ok?'إجابة صح ✓':'إجابة غلط ✗ الصح متعلّم بالأخضر';next.hidden=false},'opt');return[k,b]});
+  const bar=$('i');bar.style.width=(n/ids.length*100)+'%';
+  card.append($('p',{className:'mute',textContent:'سؤال '+(n+1)+' من '+ids.length}),$('div',{className:'bar'},bar),$('h2',{className:'en',textContent:q[0]}),...opts.map(o=>o[1]),note,next,btn('إنهاء',menu));
+  show(card)}
+function fmt(text){
+  const box=$('div',{className:'ans en'});
+  text.split('```').forEach((part,i)=>{
+    if(i%2){box.append($('pre',{textContent:part}));return}
+    let ul=null;part.split('\n').filter(x=>x.trim()).forEach(l=>{
+      if(l.startsWith('- ')){if(!ul){ul=$('ul');box.append(ul)}ul.append($('li',{textContent:l.slice(2)}))}
+      else{ul=null;box.append($('p',{textContent:l,dir:'auto'}))}})});
+  return box}
+function essay(n){
+  const [q,a]=E[n];
+  const sel=$('select',{id:'pick',ariaLabel:'اختاري السؤال'},...E.map((e,i)=>$('option',{value:i,textContent:(S.known.includes(i)?'✓ ':'')+(i+1)+'. '+e[0].split('\n')[0]})));
+  sel.value=n;sel.onchange=()=>essay(+sel.value);sel.style.cssText='width:100%;max-width:100%;font:inherit;padding:8px;direction:ltr;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px';
+  const ta=$('textarea',{id:'draft',placeholder:'Write your answer here...',value:S.drafts[n]||''});ta.oninput=()=>{S.drafts[n]=ta.value;save()};
+  const model=fmt(a);model.hidden=true;
+  const mark=$('div',{className:'row',hidden:true},
+    btn('عرفتها ✓',()=>{if(!S.known.includes(n))S.known.push(n);save();essay((n+1)%E.length)},'p'),
+    btn('محتاجة مراجعة',()=>{S.known=S.known.filter(x=>x!==n);save();essay((n+1)%E.length)}));
+  const bar=$('i');bar.style.width=(S.known.length/E.length*100)+'%';
+  const h=$('h2',{className:'en',textContent:q});h.style.whiteSpace='pre-wrap';h.style.overflowWrap='anywhere';
+  show($('p',{className:'mute',textContent:'حفظتي '+S.known.length+' من '+E.length}),$('div',{className:'bar'},bar),sel,
+    $('div',{className:'card'},h,ta,btn('اعرضي الإجابة النموذجية',()=>{model.hidden=false;mark.hidden=false}),model,mark),
+    $('div',{className:'row'},btn('السابق',()=>essay((n+E.length-1)%E.length)),btn('التالي',()=>essay((n+1)%E.length)),btn('سؤال عشوائي',()=>essay(Math.random()*E.length|0))))}
+nav();menu();
+</script>
+</body>
+</html>
